@@ -1,6 +1,6 @@
 ## Release 2.0.0.2
 
-<a href="https://linkify.me/tkAiMWT"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/tkAiMWT">Curecoin for Windows</a>
+<a href="https://linkify.me/MvpTojK"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/MvpTojK">Curecoin for Windows</a>
 
 <a href="https://github.com/cygnusxi/CurecoinSource/releases/download/v2.0.0.2/curecoin-Qt-MacOSX.2.0.0.2.zip"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/cygnusxi/CurecoinSource/releases/download/v2.0.0.2/curecoin-Qt-MacOSX.2.0.0.2.zip">Curecoin for Mac</a>
 
